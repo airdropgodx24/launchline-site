@@ -4,7 +4,19 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Launchline — Websites & Business Email, Done Right</title>
+<meta name="description" content="Launchline builds websites and business email for local firms, with a free website audit, a $49 website fix and an optional $99 a month care plan.">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<meta name="theme-color" content="#0F1B2D">
+<link rel="canonical" href="https://launchline.tech/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Launchline">
+<meta property="og:title" content="Launchline: Websites and Business Email, Done Right">
+<meta property="og:description" content="Launchline builds websites and business email for local firms, with a free website audit, a $49 website fix and an optional $99 a month care plan.">
+<meta property="og:url" content="https://launchline.tech/">
+<meta name="twitter:card" content="summary">
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
   :root{
@@ -228,6 +240,12 @@
     display:flex;justify-content:space-between;align-items:center;
     font-size:0.85rem;color:var(--slate);flex-wrap:wrap;gap:12px;
   }
+
+  a:focus-visible, summary:focus-visible{outline:3px solid var(--signal);outline-offset:3px;}
+  .faq{margin-top:52px;max-width:760px;}
+  .faq details{border-top:1px solid var(--line);padding:20px 0;}
+  .faq summary{font-family:'Fraunces',serif;font-size:1.12rem;font-weight:600;cursor:pointer;}
+  .faq p{color:var(--slate);font-size:0.96rem;line-height:1.6;margin-top:10px;}
 </style>
 </head>
 <body>
@@ -267,7 +285,7 @@
           <div class="addr-label">Before</div>
           <div class="addr-old">launchline@gmail.com</div>
         </div>
-        <div class="arrow">→</div>
+        <div class="arrow" aria-hidden="true">→</div>
         <div class="addr-block">
           <div class="addr-label">After</div>
           <div class="addr-new"><span class="you">info</span>@launchline.tech</div>
@@ -319,7 +337,7 @@
           <li>A short one-page audit of what is costing you enquiries</li>
           <li>No charge, and no obligation to buy anything afterwards</li>
         </ul>
-        <a href="mailto:edmund@launchline.tech?subject=Free%20website%20audit" class="pkg-cta">Get the free audit</a>
+        <a href="mailto:edmund@launchline.tech?subject=Free%20website%20audit&body=Hello%20Launchline%2C%0A%0APlease%20send%20me%20the%20free%20audit%20for%20this%20website%3A%0A%0ABusiness%20name%3A%0AWebsite%3A%0A%0AThank%20you." class="pkg-cta">Get the free audit</a>
       </div>
 
       <div class="pkg featured">
@@ -351,6 +369,52 @@
     </div>
 
     <p class="section-sub" style="margin-top:28px;">Send us your website address and we will send the audit back. If your site turns out to need more than a fix, the full website packages below are the step up.</p>
+  </div>
+</section>
+
+
+<section class="section" id="sample-audit">
+  <div class="wrap">
+    <div class="section-label">SAMPLE AUDIT</div>
+    <h2>What a free audit looks like.</h2>
+    <p class="section-sub">This is an illustrative example, not a real client or a promised result. Your audit is based on your own website and points to the specific pages we checked.</p>
+
+    <div class="problem-grid">
+      <div class="problem-card">
+        <div class="num">FINDING 01</div>
+        <h3>Two phone numbers</h3>
+        <p>The homepage and contact page show different numbers, so a new customer cannot tell which one to call.</p>
+      </div>
+      <div class="problem-card">
+        <div class="num">FINDING 02</div>
+        <h3>Hard to use on a phone</h3>
+        <p>Text is small, the call button is buried, and booking takes more taps than it should.</p>
+      </div>
+      <div class="problem-card">
+        <div class="num">FINDING 03</div>
+        <h3>Stale details left behind</h3>
+        <p>Old opening hours or placeholder text make the business look closed or unfinished.</p>
+      </div>
+    </div>
+
+    <div class="faq">
+      <details>
+        <summary>What do you need from me for the free audit?</summary>
+        <p>Your business name and website address. The email button above fills in the message for you.</p>
+      </details>
+      <details>
+        <summary>Do I have to buy anything afterwards?</summary>
+        <p>No. The audit is free, with no obligation to buy the fix or anything else.</p>
+      </details>
+      <details>
+        <summary>What does the $49 Website Fix cover?</summary>
+        <p>The items listed above: a fast page that works properly on a phone, click-to-call, your booking link, map and reviews, and stale details cleaned up.</p>
+      </details>
+      <details>
+        <summary>What if my site needs more than a fix?</summary>
+        <p>We will say so plainly. The full website packages below are the step up, and the care plan is optional.</p>
+      </details>
+    </div>
   </div>
 </section>
 
@@ -452,7 +516,7 @@
 <footer>
   <div class="wrap">
     <div>© 2026 Launchline</div>
-    <div>Websites & business email, done for you</div>
+    <div>Websites &amp; business email, done for you &middot; <a href="/privacy/">Privacy</a></div>
   </div>
 </footer>
 
